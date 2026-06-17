@@ -4,6 +4,21 @@ A Streamlit-based Decision Support System (DSS) that implements the **Interval-V
 
 The application helps users evaluate and rank alternatives based on multiple criteria while accounting for uncertainty through interval-valued Pythagorean fuzzy numbers.
 
+## Team Project
+
+This project was developed as part of a university group project involving students from Software Engineering, Computer Engineering, and Industrial Engineering.
+
+### My Contributions
+- Streamlit application development
+- User interface implementation
+- Integration of the IVPF-WISP methodology into the application
+- Data visualization and result presentation
+
+### Team Contributions
+- Decision model development and validation
+- Excel-based calculations and analysis
+- Research and methodology evaluation
+
 ## Project Overview
 
 This project was developed to demonstrate the application of the IVPF-WISP methodology in decision-making scenarios. As a case study, the system was used to analyze transportation alternatives based on criteria such as:
