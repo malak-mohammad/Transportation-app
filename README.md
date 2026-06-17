@@ -59,8 +59,8 @@ Explains the theoretical background of the IVPF-WISP methodology and its impleme
 Clone the repository:
 
 ```bash
-git clone https://github.com/malak-mohammad/ivpf-wisp-decision-support-system.git
-cd ivpf-wisp-decision-support-system
+git clone https://github.com/malak-mohammad/IVPF-WISP-Decision-Support-System.git
+cd IVPF-WISP-Decision-Support-System
 ```
 
 Create and activate a virtual environment:
